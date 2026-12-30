@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Add, complete, and organize tasks in your study plan.">
+    <title>Plan | Study Planner</title>
+    <link rel="stylesheet" href="app.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html">Study Planner</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Overview</a>
+        <a href="plan.html" aria-current="page">Plan</a>
+        <a href="resources.html">Resources</a>
+        <a href="profile.html">Profile</a>
+      </nav>
+      <div class="account" id="account">
+        <span id="current-user-name"></span>
+        <button type="button" id="logout-button">Log out</button>
+      </div>
+    </header>
+    <main class="page-content" id="page-content">
+      <header class="page-heading">
+        <h1>Your plan</h1>
+        <p>Add topics to study and keep their status up to date.</p>
+      </header>
+      <section class="form-panel" aria-labelledby="new-task-heading">
+        <h2 class="section-heading" id="new-task-heading">Add a task</h2>
+        <form id="task-form">
+          <div class="form-grid">
+            <div class="field">
+              <label for="task-title">Task</label>
+              <input id="task-title" name="title" type="text" placeholder="e.g. Review functions" required maxlength="80">
+            </div>
+            <div class="field">
+              <label for="task-subject">Subject</label>
+              <select id="task-subject" name="subject" required>
+                <option value="">Choose a subject</option>
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JavaScript</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="task-date">Date (optional)</label>
+              <input id="task-date" name="date" type="date">
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="primary-button" type="submit">Add to plan</button>
+            <p class="form-message" id="task-message" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+      <section aria-labelledby="list-heading">
+        <div class="section-bar">
+          <h2 id="list-heading">Your tasks</h2>
+          <div class="field">
+            <label for="task-filter">Show</label>
+            <select id="task-filter" name="filter">
+              <option value="all">All</option>
+              <option value="pending">Pending</option>
+              <option value="complete">Completed</option>
+            </select>
+          </div>
+        </div>
+        <ul class="task-list" id="task-list" aria-live="polite"></ul>
+      </section>
+    </main>
+    <section class="page-content hidden" id="access-message">
+      <h1>Please sign in</h1>
+      <p>You need to sign in to use the Study Planner.</p>
+      <a href="login.html">Go to sign in</a>
+    </section>
+    <footer class="site-footer">
+      <p>Cristiano Bleve - S00045624</p>
+    </footer>
+  </body>
+</html>

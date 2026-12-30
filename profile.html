@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="View and update your local Study Planner profile.">
+    <title>Profile | Study Planner</title>
+    <link rel="stylesheet" href="app.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html">Study Planner</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Overview</a>
+        <a href="plan.html">Plan</a>
+        <a href="resources.html">Resources</a>
+        <a href="profile.html" aria-current="page">Profile</a>
+      </nav>
+      <div class="account" id="account">
+        <span id="current-user-name"></span>
+        <button type="button" id="logout-button">Log out</button>
+      </div>
+    </header>
+    <main class="page-content" id="page-content">
+      <header class="page-heading">
+        <h1>Your profile</h1>
+        <p>Your name and email are saved in this browser.</p>
+      </header>
+      <section aria-labelledby="profile-details-heading">
+        <h2 class="section-heading" id="profile-details-heading">Current details</h2>
+        <dl class="profile-details">
+          <div><dt>Name</dt><dd id="profile-name-display">Not set</dd></div>
+          <div><dt>Email</dt><dd id="profile-email-display">Not set</dd></div>
+        </dl>
+      </section>
+      <section class="form-panel" aria-labelledby="edit-profile-heading">
+        <h2 class="section-heading" id="edit-profile-heading">Edit profile</h2>
+        <form id="profile-form">
+          <div class="form-grid">
+            <div class="field">
+              <label for="profile-name">Name</label>
+              <input id="profile-name" name="name" type="text" autocomplete="name" required maxlength="50">
+            </div>
+            <div class="field">
+              <label for="profile-email">Email</label>
+              <input id="profile-email" name="email" type="email" autocomplete="email" required>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="primary-button" type="submit">Save changes</button>
+            <p class="form-message" id="profile-message" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </main>
+    <section class="page-content hidden" id="access-message">
+      <h1>Please sign in</h1>
+      <p>You need to sign in to use the Study Planner.</p>
+      <a href="login.html">Go to sign in</a>
+    </section>
+    <footer class="site-footer">
+      <p>Cristiano Bleve - S00045624</p>
+    </footer>
+  </body>
+</html>

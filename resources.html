@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse and filter sample content loaded from an external service.">
+    <title>Resources | Study Planner</title>
+    <link rel="stylesheet" href="app.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html">Study Planner</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Overview</a>
+        <a href="plan.html">Plan</a>
+        <a href="resources.html" aria-current="page">Resources</a>
+        <a href="profile.html">Profile</a>
+      </nav>
+      <div class="account" id="account">
+        <span id="current-user-name"></span>
+        <button type="button" id="logout-button">Log out</button>
+      </div>
+    </header>
+    <main class="page-content" id="page-content">
+      <header class="page-heading">
+        <h1>Resources to explore</h1>
+        <p>Sample content loaded from JSONPlaceholder.</p>
+      </header>
+      <section aria-labelledby="resource-list-heading">
+        <div class="section-bar">
+          <h2 id="resource-list-heading">Resource list</h2>
+          <button class="text-button" type="button" id="reload-resources">Reload</button>
+        </div>
+        <div class="filter-row">
+          <div class="field">
+            <label for="resource-search">Search content</label>
+            <input id="resource-search" name="search" type="search" placeholder="Type a keyword">
+          </div>
+        </div>
+        <p class="form-message" id="resource-state" role="status" aria-live="polite"></p>
+        <ul class="resource-list" id="resource-list"></ul>
+      </section>
+    </main>
+    <section class="page-content hidden" id="access-message">
+      <h1>Please sign in</h1>
+      <p>You need to sign in to use the Study Planner.</p>
+      <a href="login.html">Go to sign in</a>
+    </section>
+    <footer class="site-footer">
+      <p>Cristiano Bleve - S00045624</p>
+    </footer>
+  </body>
+</html>

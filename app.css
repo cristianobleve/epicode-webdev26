@@ -1,0 +1,330 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  color: #222222;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+a {
+  color: #006747;
+}
+
+a:hover {
+  color: #004d36;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button,
+.primary-button {
+  min-height: 42px;
+  padding: 8px 16px;
+  border: 1px solid #006747;
+  border-radius: 5px;
+  background: #006747;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+button:hover,
+.primary-button:hover {
+  background: #004d36;
+}
+
+button:focus,
+input:focus,
+select:focus,
+a:focus {
+  outline: 2px solid #006747;
+  outline-offset: 2px;
+}
+
+.primary-button {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+}
+
+.topbar {
+  padding: 16px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid #dddddd;
+}
+
+.brand {
+  color: #222222;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.topbar nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.topbar nav a {
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.topbar nav a[aria-current="page"] {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.account {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.page-content {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  flex: 1;
+}
+
+.page-heading {
+  margin-bottom: 32px;
+}
+
+.page-heading p,
+.login-panel > p {
+  color: #555555;
+}
+
+.section-heading {
+  margin-bottom: 16px;
+}
+
+.summary-list {
+  margin: 0 0 48px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.summary-list div {
+  min-width: 130px;
+  padding-right: 24px;
+  border-right: 1px solid #dddddd;
+}
+
+.summary-list dd {
+  margin: 8px 0 0;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.section-bar,
+.task-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.section-bar {
+  margin-bottom: 16px;
+}
+
+.task-list,
+.resource-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.task-row,
+.resource-row {
+  padding: 16px 0;
+  border-top: 1px solid #dddddd;
+}
+
+.task-list li:last-child,
+.resource-list li:last-child {
+  border-bottom: 1px solid #dddddd;
+}
+
+.task-details {
+  min-width: 0;
+}
+
+.task-meta {
+  margin: 4px 0 0;
+  color: #666666;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.task-row.is-complete strong {
+  color: #666666;
+  text-decoration: line-through;
+}
+
+.form-panel {
+  max-width: 680px;
+  margin-bottom: 48px;
+}
+
+.form-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.field {
+  min-width: 220px;
+  margin-bottom: 16px;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field label {
+  font-weight: bold;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #222222;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.form-message,
+.muted-text {
+  color: #666666;
+}
+
+.filter-row {
+  margin-bottom: 24px;
+}
+
+.resource-row h2 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.resource-row p {
+  margin-bottom: 0;
+}
+
+.login-page {
+  width: 100%;
+  padding: 48px 24px;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-panel {
+  width: 100%;
+  max-width: 420px;
+}
+
+.login-panel h1 {
+  margin-bottom: 12px;
+}
+
+.login-panel > p {
+  margin-bottom: 24px;
+}
+
+.login-panel .primary-button {
+  width: 100%;
+}
+
+.signed-in-panel {
+  padding: 24px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 12px;
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+}
+
+.hidden {
+  display: none;
+}
+
+.site-footer {
+  padding: 16px 5%;
+  border-top: 1px solid #dddddd;
+  color: #666666;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .topbar nav {
+    gap: 12px;
+  }
+
+  .page-content {
+    padding: 32px 20px;
+  }
+
+  .task-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .form-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

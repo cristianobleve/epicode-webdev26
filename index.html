@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Organize the topics you need to review and keep track of your study plan.">
+    <title>My Plan | Study Planner</title>
+    <link rel="stylesheet" href="app.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html">Study Planner</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Overview</a>
+        <a href="plan.html">Plan</a>
+        <a href="resources.html">Resources</a>
+        <a href="profile.html">Profile</a>
+      </nav>
+      <div class="account" id="account">
+        <span id="current-user-name"></span>
+        <button type="button" id="logout-button">Log out</button>
+      </div>
+    </header>
+    <main class="page-content" id="page-content">
+      <header class="page-heading">
+        <h1 id="welcome-heading">Your study plan</h1>
+        <p>Organize study topics and track your review progress.</p>
+      </header>
+      <section aria-labelledby="summary-heading">
+        <h2 class="section-heading" id="summary-heading">Task summary</h2>
+        <dl class="summary-list">
+          <div><dt>Pending</dt><dd id="pending-count">0</dd></div>
+          <div><dt>Completed</dt><dd id="completed-count">0</dd></div>
+          <div><dt>Total</dt><dd id="total-count">0</dd></div>
+        </dl>
+      </section>
+      <section aria-labelledby="tasks-heading">
+        <div class="section-bar">
+          <h2 id="tasks-heading">Study tasks</h2>
+          <a href="plan.html">Open plan</a>
+        </div>
+        <p class="muted-text">Sample tasks are included to demonstrate the plan.</p>
+        <ul class="task-list" id="task-preview" aria-live="polite"></ul>
+      </section>
+    </main>
+    <section class="page-content hidden" id="access-message">
+      <h1>Please sign in</h1>
+      <p>You need to sign in to use the Study Planner.</p>
+      <a href="login.html">Go to sign in</a>
+    </section>
+    <footer class="site-footer">
+      <p>Cristiano Bleve - S00045624</p>
+    </footer>
+  </body>
+</html>
